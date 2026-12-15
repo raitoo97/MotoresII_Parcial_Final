@@ -12,77 +12,77 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 469c24fdb3bd6431b92cc1465bd9166b, type: 3}
   m_Name: RemoteConfigDataStoreAsset
   m_EditorClassIdentifier: 
-  _rsKeyList: "[\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"60888dc7-84e9-4ecc-8552-3e55e36c8cff\"\r\n   
+  _rsKeyList: "[\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"53b1e70b-67ba-4c7d-83d2-66f0d17d5594\"\r\n   
     },\r\n    \"rs\": {\r\n      \"key\": \"coinsPerWin\",\r\n      \"type\": \"int\",\r\n     
     \"value\": 100\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\":
-    \"30c5abda-5237-4ea8-9cd3-f6878b048eb9\"\r\n    },\r\n    \"rs\": {\r\n     
+    \"044931e4-636e-4dea-b953-c73f72c6fe48\"\r\n    },\r\n    \"rs\": {\r\n     
     \"key\": \"secondsToRecover\",\r\n      \"type\": \"float\",\r\n      \"value\":
-    60.0\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"0312d6cc-fcee-4ecb-93bc-c6bcee8d3573\"\r\n   
+    60.0\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"b00c1c5b-d5e6-40f2-89f8-4e87dc6aa51c\"\r\n   
     },\r\n    \"rs\": {\r\n      \"key\": \"adCompletedReward\",\r\n      \"type\":
     \"int\",\r\n      \"value\": 3\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n     
-    \"entityId\": \"0ef6931e-6a1c-4586-b623-b8d20ab39600\"\r\n    },\r\n    \"rs\":
+    \"entityId\": \"f89c0ce6-eaf8-4117-a389-90dc8716644d\"\r\n    },\r\n    \"rs\":
     {\r\n      \"key\": \"adSkippedReward\",\r\n      \"type\": \"int\",\r\n     
     \"value\": 1\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\":
-    \"a70f6be8-4da7-4106-be3c-8e78f963840c\"\r\n    },\r\n    \"rs\": {\r\n     
+    \"c196a991-6ed6-496c-9daf-803ca4a12d55\"\r\n    },\r\n    \"rs\": {\r\n     
     \"key\": \"refundStaminaOnWin\",\r\n      \"type\": \"bool\",\r\n      \"value\":
-    true\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"67493b97-e77e-4b64-8bd1-e1a5260293a6\"\r\n   
+    true\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"8bdadc59-2c6e-4e7b-946d-47e0a68a07dc\"\r\n   
     },\r\n    \"rs\": {\r\n      \"key\": \"maxEnemiesOnScreen\",\r\n      \"type\":
     \"int\",\r\n      \"value\": 20\r\n    }\r\n  },\r\n  {\r\n    \"metadata\":
-    {\r\n      \"entityId\": \"8e5e59fc-9090-4d5f-9878-b729ff2952c6\"\r\n    },\r\n   
+    {\r\n      \"entityId\": \"817bcad9-9454-4141-a5e7-707222874c4f\"\r\n    },\r\n   
     \"rs\": {\r\n      \"key\": \"enemiesToKillLevel1\",\r\n      \"type\": \"int\",\r\n     
     \"value\": 20\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\":
-    \"b85fefa0-61d9-4168-b70a-16a7a5bd8933\"\r\n    },\r\n    \"rs\": {\r\n     
+    \"31f34181-8b0c-42a0-bdb8-18a423397564\"\r\n    },\r\n    \"rs\": {\r\n     
     \"key\": \"enemiesToKillLevel2\",\r\n      \"type\": \"int\",\r\n      \"value\":
-    35\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"ae606711-29ce-4cdb-8d56-254a15bea702\"\r\n   
+    35\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"7ec800ab-3e23-48ff-a4ec-a99af6f3c9c5\"\r\n   
     },\r\n    \"rs\": {\r\n      \"key\": \"enemiesToKillTutorial\",\r\n      \"type\":
     \"int\",\r\n      \"value\": 10\r\n    }\r\n  },\r\n  {\r\n    \"metadata\":
-    {\r\n      \"entityId\": \"9b1100e3-807c-40be-9426-e1ca53a97972\"\r\n    },\r\n   
+    {\r\n      \"entityId\": \"db02e5a2-e5ac-41b2-871d-14ba997bbe5b\"\r\n    },\r\n   
     \"rs\": {\r\n      \"key\": \"playerMaxHealth\",\r\n      \"type\": \"int\",\r\n     
     \"value\": 5\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\":
-    \"47e55ebb-05cf-4a77-b423-20c711920e99\"\r\n    },\r\n    \"rs\": {\r\n     
+    \"f53dd9c8-dbb4-4114-b446-2bc3733f88f8\"\r\n    },\r\n    \"rs\": {\r\n     
     \"key\": \"playerInvincibilityDuration\",\r\n      \"type\": \"float\",\r\n     
     \"value\": 1.5\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\":
-    \"7d2af0a0-8b8f-447f-848b-2ef9637825e9\"\r\n    },\r\n    \"rs\": {\r\n     
+    \"cdf265a3-0086-4b2d-9bc0-baed7a4da241\"\r\n    },\r\n    \"rs\": {\r\n     
     \"key\": \"patrolEnemySpeed\",\r\n      \"type\": \"float\",\r\n      \"value\":
-    2.0\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"a30c6949-d2c6-49ff-9d36-881393333211\"\r\n   
+    2.0\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"e3c640af-c21e-46f9-940d-c5bd0b47b94d\"\r\n   
     },\r\n    \"rs\": {\r\n      \"key\": \"ghostSpeed\",\r\n      \"type\": \"float\",\r\n     
     \"value\": 1.2\r\n    }\r\n  }\r\n]"
-  _rsLastCachedKeyList: "[\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"60888dc7-84e9-4ecc-8552-3e55e36c8cff\"\r\n   
+  _rsLastCachedKeyList: "[\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"53b1e70b-67ba-4c7d-83d2-66f0d17d5594\"\r\n   
     },\r\n    \"rs\": {\r\n      \"key\": \"coinsPerWin\",\r\n      \"type\": \"int\",\r\n     
     \"value\": 100\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\":
-    \"30c5abda-5237-4ea8-9cd3-f6878b048eb9\"\r\n    },\r\n    \"rs\": {\r\n     
+    \"044931e4-636e-4dea-b953-c73f72c6fe48\"\r\n    },\r\n    \"rs\": {\r\n     
     \"key\": \"secondsToRecover\",\r\n      \"type\": \"float\",\r\n      \"value\":
-    60.0\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"0312d6cc-fcee-4ecb-93bc-c6bcee8d3573\"\r\n   
+    60.0\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"b00c1c5b-d5e6-40f2-89f8-4e87dc6aa51c\"\r\n   
     },\r\n    \"rs\": {\r\n      \"key\": \"adCompletedReward\",\r\n      \"type\":
     \"int\",\r\n      \"value\": 3\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n     
-    \"entityId\": \"0ef6931e-6a1c-4586-b623-b8d20ab39600\"\r\n    },\r\n    \"rs\":
+    \"entityId\": \"f89c0ce6-eaf8-4117-a389-90dc8716644d\"\r\n    },\r\n    \"rs\":
     {\r\n      \"key\": \"adSkippedReward\",\r\n      \"type\": \"int\",\r\n     
     \"value\": 1\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\":
-    \"a70f6be8-4da7-4106-be3c-8e78f963840c\"\r\n    },\r\n    \"rs\": {\r\n     
+    \"c196a991-6ed6-496c-9daf-803ca4a12d55\"\r\n    },\r\n    \"rs\": {\r\n     
     \"key\": \"refundStaminaOnWin\",\r\n      \"type\": \"bool\",\r\n      \"value\":
-    true\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"67493b97-e77e-4b64-8bd1-e1a5260293a6\"\r\n   
+    true\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"8bdadc59-2c6e-4e7b-946d-47e0a68a07dc\"\r\n   
     },\r\n    \"rs\": {\r\n      \"key\": \"maxEnemiesOnScreen\",\r\n      \"type\":
     \"int\",\r\n      \"value\": 20\r\n    }\r\n  },\r\n  {\r\n    \"metadata\":
-    {\r\n      \"entityId\": \"8e5e59fc-9090-4d5f-9878-b729ff2952c6\"\r\n    },\r\n   
+    {\r\n      \"entityId\": \"817bcad9-9454-4141-a5e7-707222874c4f\"\r\n    },\r\n   
     \"rs\": {\r\n      \"key\": \"enemiesToKillLevel1\",\r\n      \"type\": \"int\",\r\n     
     \"value\": 20\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\":
-    \"b85fefa0-61d9-4168-b70a-16a7a5bd8933\"\r\n    },\r\n    \"rs\": {\r\n     
+    \"31f34181-8b0c-42a0-bdb8-18a423397564\"\r\n    },\r\n    \"rs\": {\r\n     
     \"key\": \"enemiesToKillLevel2\",\r\n      \"type\": \"int\",\r\n      \"value\":
-    35\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"ae606711-29ce-4cdb-8d56-254a15bea702\"\r\n   
+    35\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"7ec800ab-3e23-48ff-a4ec-a99af6f3c9c5\"\r\n   
     },\r\n    \"rs\": {\r\n      \"key\": \"enemiesToKillTutorial\",\r\n      \"type\":
     \"int\",\r\n      \"value\": 10\r\n    }\r\n  },\r\n  {\r\n    \"metadata\":
-    {\r\n      \"entityId\": \"9b1100e3-807c-40be-9426-e1ca53a97972\"\r\n    },\r\n   
+    {\r\n      \"entityId\": \"db02e5a2-e5ac-41b2-871d-14ba997bbe5b\"\r\n    },\r\n   
     \"rs\": {\r\n      \"key\": \"playerMaxHealth\",\r\n      \"type\": \"int\",\r\n     
     \"value\": 5\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\":
-    \"47e55ebb-05cf-4a77-b423-20c711920e99\"\r\n    },\r\n    \"rs\": {\r\n     
+    \"f53dd9c8-dbb4-4114-b446-2bc3733f88f8\"\r\n    },\r\n    \"rs\": {\r\n     
     \"key\": \"playerInvincibilityDuration\",\r\n      \"type\": \"float\",\r\n     
     \"value\": 1.5\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\":
-    \"7d2af0a0-8b8f-447f-848b-2ef9637825e9\"\r\n    },\r\n    \"rs\": {\r\n     
+    \"cdf265a3-0086-4b2d-9bc0-baed7a4da241\"\r\n    },\r\n    \"rs\": {\r\n     
     \"key\": \"patrolEnemySpeed\",\r\n      \"type\": \"float\",\r\n      \"value\":
-    2.0\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"a30c6949-d2c6-49ff-9d36-881393333211\"\r\n   
+    2.0\r\n    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"e3c640af-c21e-46f9-940d-c5bd0b47b94d\"\r\n   
     },\r\n    \"rs\": {\r\n      \"key\": \"ghostSpeed\",\r\n      \"type\": \"float\",\r\n     
     \"value\": 1.2\r\n    }\r\n  }\r\n]"
-  _environments: "[\r\n  {\r\n    \"projectId\": \"f33f9abe-5e69-44a8-add2-99dab36ad97e\",\r\n   
-    \"name\": \"production\",\r\n    \"id\": \"70b38dbb-008c-471e-beaa-61133995beec\",\r\n   
-    \"isDefault\": true,\r\n    \"createdAt\": \"2026-09-11T13:34:43Z\",\r\n    \"updatedAt\":
-    \"2026-09-11T13:34:43Z\"\r\n  }\r\n]"
+  _environments: "[\r\n  {\r\n    \"projectId\": \"8be86f25-5961-419e-9c50-d4727a636471\",\r\n   
+    \"name\": \"production\",\r\n    \"id\": \"044265b2-ff71-488e-89ee-330c11cde92a\",\r\n   
+    \"isDefault\": true,\r\n    \"createdAt\": \"2026-12-15T18:03:20Z\",\r\n    \"updatedAt\":
+    \"2026-12-15T18:03:20Z\"\r\n  }\r\n]"
