@@ -1,0 +1,10 @@
+using UnityEngine;
+// Confirmacion para abandonar el nivel y volver al menu. Se abre desde la pausa.
+// Cancelar usa BTN_Back (vuelve a la pausa).
+public class ScreenMenuConfirm : ScreenBase
+{
+    public void BTN_ConfirmMenu()
+    {
+        SceneLoader.Instance.LoadScene(SceneNames.MainMenu);
+    }
+}
